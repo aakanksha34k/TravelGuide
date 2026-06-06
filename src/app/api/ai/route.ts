@@ -25,7 +25,7 @@ Respond in Markdown format. If a user asks in a specific language, respond in th
       });
     }
 
-    const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+    const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
     const result = await model.generateContent(fullPrompt);
     const response = await result.response;
     const text = response.text();
